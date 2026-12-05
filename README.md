@@ -1,3 +1,5 @@
+> **Note: This repository is superseded by [hubctl-extensions](https://github.com/arkadijs/hubctl-extensions) and has been archived.**
+
 # Hub CLI extensions
 
 Extensions are scripts written to extend [Hub CLI] functionality.
